@@ -1,0 +1,8 @@
+[
+  {"evidence_id":"DEMO-FAQ-01","dataset_id":"demo-v1","version":"2026-11-29.1","source_file":"demo/faq.md","section":"1. 服务范围","text":"本模拟目录用于算力服务售前原型验证，覆盖单机GPU租用、推理验证和小规模研发试用。规格、价格和地域均为合成记录，不代表上海锦源昇实际在售资源。","source_kind":"synthetic"},
+  {"evidence_id":"DEMO-FAQ-02","dataset_id":"demo-v1","version":"2026-11-29.1","source_file":"demo/faq.md","section":"2. 费用口径","text":"演示资源按每GPU小时计费：GPU张数 × 每天使用小时数 × 使用天数 × 单价。预算只比较GPU资源费用，不包含税费、存储、带宽和技术服务；正式价格需另行确认。","source_kind":"synthetic"},
+  {"evidence_id":"DEMO-FAQ-03","dataset_id":"demo-v1","version":"2026-11-29.1","source_file":"demo/faq.md","section":"3. 适配边界","text":"显存和张数满足条件仅表示字段初筛通过。软件兼容、模型部署、吞吐和时延需要实际测试；多卡总显存不等于单卡显存，本演示没有真实适配测试记录。","source_kind":"synthetic"},
+  {"evidence_id":"DEMO-FAQ-04","dataset_id":"demo-v1","version":"2026-11-29.1","source_file":"demo/faq.md","section":"4. 库存与交付","text":"目录启用表示允许参与筛选，不代表实时库存或现货。原型不连接真实库存，不承诺交付日期，也不会下单或发送正式报价。","source_kind":"synthetic"},
+  {"evidence_id":"DEMO-FAQ-05","dataset_id":"demo-v1","version":"2026-11-29.1","source_file":"demo/faq.md","section":"5. 超出范围","text":"大规模训练集群、复杂网络拓扑和生产推理性能优化需要技术人员单独确认，本原型不自动给出此类工程方案。","source_kind":"synthetic"},
+  {"evidence_id":"DEMO-FAQ-06","dataset_id":"demo-v1","version":"2026-11-29.1","source_file":"demo/faq.md","section":"6. 数据替换","text":"本阶段使用模拟业务数据。真实资料、目录与价格应经确认后登记到独立企业数据集，企业缺项不得由模拟数据补齐。","source_kind":"synthetic"}
+]

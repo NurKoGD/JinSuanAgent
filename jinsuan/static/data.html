@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>锦算助手 · 数据管理</title>
+  <link rel="stylesheet" href="/static/data.css">
+  <script src="/static/data.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><strong>锦算助手</strong><span>数据管理</span></div>
+    <nav aria-label="工作台导航"><a href="/">售前咨询</a><a href="/static/data.html" aria-current="page">数据管理</a></nav>
+  </header>
+  <main class="workspace">
+    <div class="page-heading">
+      <div><h1>数据管理</h1><p class="muted">目录、价格、知识资料与版本记录</p></div>
+      <button id="refresh" type="button">刷新版本</button>
+    </div>
+    <p class="replacement-note" id="replacement-note"><strong>整批替换当前目录、价格与资料；未上传的表为空。</strong></p>
+    <p id="notice" class="notice" role="status" aria-live="polite">正在读取数据集…</p>
+    <div id="error" class="error" role="alert" hidden></div>
+    <form id="import-form" aria-describedby="replacement-note">
+      <fieldset id="import-fields">
+        <legend class="sr-only">导入数据</legend>
+        <section class="work-section" aria-labelledby="dataset-heading">
+          <div class="section-heading"><h2 id="dataset-heading">导入批次</h2><span id="active-label" class="muted">尚未选择数据集</span></div>
+          <div class="batch-fields">
+            <div class="field"><label for="dataset-select">已有数据集</label><select id="dataset-select"><option value="">新建数据集</option></select></div>
+            <div class="field"><label for="dataset-id">数据集标识</label><input id="dataset-id" name="dataset_id" maxlength="64" pattern="[A-Za-z0-9_-]{1,64}" required autocomplete="off" placeholder="例如 company-main" aria-describedby="dataset-hint"><p id="dataset-hint" class="hint">字母、数字、下划线或短横线，最多64位。</p></div>
+            <div class="field"><label for="source-kind">业务数据来源</label><select id="source-kind" name="source_kind"><option value="synthetic">模拟业务数据</option><option value="company_provided">公司提供</option></select></div>
+            <div class="field"><label for="batch-label">版本名称</label><input id="batch-label" name="label" maxlength="100" autocomplete="off" placeholder="例如 11月服务目录"></div>
+          </div>
+        </section>
+        <section class="work-section" aria-labelledby="tables-heading">
+          <div class="section-heading"><h2 id="tables-heading">业务表与知识表</h2><span class="muted">CSV / XLSX / JSON，每表一个文件</span></div>
+          <div id="table-uploads" class="table-uploads"></div>
+        </section>
+        <section class="work-section" aria-labelledby="documents-heading">
+          <div class="section-heading"><h2 id="documents-heading">公司背景资料</h2><span class="source-badge company">公司提供 · 背景资料</span></div>
+          <p class="muted section-copy">PDF / MD 单独保留来源与页码，不作为服务目录或价格。PDF 页码为物理页码。</p>
+          <div class="document-upload">
+            <div class="field"><label for="documents">资料文件（可多选）</label><input id="documents" name="documents" type="file" accept=".pdf,.md" multiple></div>
+            <button id="clear-documents" class="small-button" type="button" disabled>清空资料</button>
+          </div>
+          <ul id="document-list" class="document-list"></ul>
+        </section>
+      </fieldset>
+      <div class="import-actions"><span id="preview-state" class="muted" role="status">尚未生成预览</span><button id="preview-button" class="primary" type="submit" disabled>校验并预览</button></div>
+    </form>
+    <section class="work-section" aria-labelledby="preview-heading">
+      <div class="section-heading"><h2 id="preview-heading">导入预览</h2><span id="validation-state" class="muted">待校验</span></div>
+      <p id="preview-empty" class="empty">选择文件后校验并预览，确认内容后启用。</p>
+      <div id="preview-results" hidden>
+        <p id="preview-batch" class="muted"></p>
+        <div id="preview-counts" class="counts"></div>
+        <div id="preview-warnings" class="warnings" hidden><h3>注意事项</h3><ul id="warning-list"></ul></div>
+        <div id="preview-errors" class="validation-errors" hidden><h3>校验错误</h3><div id="error-table"></div></div>
+        <div id="preview-payload"></div>
+      </div>
+      <div class="activation-bar"><span class="muted">启用后，新咨询使用该版本。</span><button id="activate-button" class="primary" type="button" disabled>启用此批次</button></div>
+    </section>
+    <section class="work-section" aria-labelledby="versions-heading">
+      <div class="section-heading"><h2 id="versions-heading">版本记录</h2><span id="versions-dataset" class="muted">尚未选择数据集</span></div>
+      <p id="versions-state" class="empty" role="status">选择已有数据集后查看版本。</p>
+      <div id="versions-list"></div>
+      <section id="version-detail" class="version-detail" aria-labelledby="version-detail-heading" hidden>
+        <div class="section-heading"><h3 id="version-detail-heading">版本内容</h3><button id="close-version" class="small-button" type="button">收起内容</button></div>
+        <p id="version-detail-label" class="muted"></p>
+        <div id="version-payload"></div>
+      </section>
+    </section>
+    <noscript><p class="error">请启用 JavaScript 后管理数据。</p></noscript>
+  </main>
+</body>
+</html>

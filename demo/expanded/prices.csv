@@ -1,0 +1,9 @@
+price_id,offering_id,dataset_id,version,amount_cny,unit,effective_from,effective_to,source_kind
+DEMO-PRICE-01,DEMO-GPU-01,demo-v1,2026-11-29.2,4.00,CNY/GPU/hour,2026-01-01,2027-12-31,synthetic
+DEMO-PRICE-02,DEMO-GPU-02,demo-v1,2026-11-29.2,6.00,CNY/GPU/hour,2026-01-01,2027-12-31,synthetic
+DEMO-PRICE-03,DEMO-GPU-03,demo-v1,2026-11-29.2,10.00,CNY/GPU/hour,2026-01-01,2027-12-31,synthetic
+DEMO-PRICE-04,DEMO-GPU-04,demo-v1,2026-11-29.2,1.00,CNY/GPU/hour,2026-01-01,2027-12-31,synthetic
+DEMO-PRICE-05,DEMO-GPU-05,demo-v1,2026-11-29.2,2.00,CNY/GPU/hour,2026-01-01,2027-12-31,synthetic
+DEMO-PRICE-06,DEMO-GPU-06,demo-v1,2026-11-29.2,3.50,CNY/GPU/hour,2026-01-01,2027-12-31,synthetic
+DEMO-PRICE-07,DEMO-GPU-07,demo-v1,2026-11-29.2,6.50,CNY/GPU/hour,2026-01-01,2027-12-31,synthetic
+DEMO-PRICE-08,DEMO-GPU-08,demo-v1,2026-11-29.2,12.00,CNY/GPU/hour,2026-01-01,2027-12-31,synthetic

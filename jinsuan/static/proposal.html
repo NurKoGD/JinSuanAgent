@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>锦算助手 · 方案文稿</title>
+  <link rel="stylesheet" href="/static/proposal.css">
+  <script src="/static/proposal.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><strong>锦算助手</strong><span>方案文稿</span></div>
+    <nav aria-label="工作台导航"><a href="/">售前咨询</a><a href="/data">数据与资料</a></nav>
+  </header>
+  <main class="workspace">
+    <div class="page-heading">
+      <div><h1>方案文稿</h1><p id="proposal-reference" class="muted">正在读取方案…</p></div>
+      <button id="reload-button" type="button" disabled>重新读取</button>
+    </div>
+    <div class="revision-bar">
+      <div class="field revision-field"><label for="revision-select">文稿修订</label><select id="revision-select" disabled><option value="generated">生成原稿</option></select></div>
+      <div class="revision-meta"><p id="revision-info" class="muted">尚未读取</p><p id="document-status" role="status" aria-live="polite">正在读取方案…</p></div>
+      <button id="latest-button" type="button" hidden>编辑最新修订</button>
+    </div>
+    <div id="error" class="error" role="alert" hidden></div>
+    <div id="conflict-message" class="warning" role="alert" hidden>已有其他窗口保存了更新修订。当前输入已保留。请先复制需要保留的文字，再点击“编辑最新修订”重新读取。</div>
+    <div id="historical-note" class="warning" hidden>当前为历史文稿，仅供查看和导出。编辑请切到最新修订。</div>
+    <div id="document-layout" class="document-layout" aria-busy="true">
+      <form id="editor-form" class="editor" aria-labelledby="editor-heading">
+        <div class="section-heading"><h2 id="editor-heading">文稿信息</h2><span id="edit-mode" class="muted">待加载</span></div>
+        <fieldset id="editor-fields" disabled>
+          <legend class="sr-only">可编辑的文稿信息</legend>
+          <div class="field"><label for="title">方案标题</label><input id="title" name="title" type="text" autocomplete="off"></div>
+          <div class="identity-fields">
+            <div class="field"><label for="customer-name">客户名称</label><input id="customer-name" name="customer_name" type="text" autocomplete="off"></div>
+            <div class="field"><label for="author">编写人</label><input id="author" name="author" type="text" autocomplete="off"></div>
+          </div>
+          <div class="field"><label for="selected-offering">选定候选</label><select id="selected-offering" name="selected_offering_id"><option value="">暂不指定</option></select></div>
+          <div class="field"><label for="summary">方案摘要</label><textarea id="summary" name="summary" rows="6"></textarea></div>
+          <div class="field"><label for="notes">人工备注</label><textarea id="notes" name="notes" rows="5"></textarea></div>
+        </fieldset>
+        <div class="editor-actions"><button id="save-button" class="primary" type="submit" disabled>保存新修订</button><button id="discard-button" type="button" disabled>放弃修改</button></div>
+        <p id="save-hint" class="hint">每次保存新增一条修订记录。</p>
+        <div class="export-actions"><button id="export-button" type="button" disabled>下载 Word</button><p id="export-hint" class="hint">下载当前所选原稿或已保存修订。</p></div>
+      </form>
+      <article id="snapshot" class="snapshot" aria-labelledby="snapshot-title" hidden>
+        <div class="section-heading"><h2>方案预览</h2><span id="preview-state" class="muted">已保存文稿</span></div>
+        <h3 id="snapshot-title" class="document-title"></h3>
+        <dl id="annotation-meta" class="annotation-meta"></dl>
+        <p id="annotation-summary" class="annotation-text"></p>
+        <section class="snapshot-section" aria-labelledby="requirements-heading"><div class="section-heading"><h3 id="requirements-heading">需求快照</h3><span id="requirement-version" class="muted"></span></div><dl id="requirements" class="requirements"></dl></section>
+        <section class="snapshot-section" aria-labelledby="candidates-heading"><h3 id="candidates-heading">候选与费用</h3><p id="outcome" class="outcome"></p><div id="costs"></div><div id="candidates"></div><div id="alternatives"></div></section>
+        <section class="snapshot-section" aria-labelledby="excluded-heading"><h3 id="excluded-heading">排除记录</h3><div id="excluded"></div></section>
+        <section class="snapshot-section" aria-labelledby="pending-heading"><h3 id="pending-heading">待确认与费用边界</h3><ul id="pending"></ul></section>
+        <section class="snapshot-section" aria-labelledby="sources-heading"><h3 id="sources-heading">资料依据与原文</h3><div id="sources"></div></section>
+        <section class="snapshot-section" aria-labelledby="notes-heading"><h3 id="notes-heading">人工备注</h3><p id="annotation-notes" class="annotation-text"></p></section>
+        <footer class="snapshot-footer"><h3>生成记录</h3><dl id="snapshot-provenance" class="provenance"></dl></footer>
+      </article>
+      <p id="snapshot-empty" class="empty">正在读取生成方案与修订记录…</p>
+    </div>
+    <noscript><p class="error">请启用 JavaScript 后查看和编辑方案。</p></noscript>
+  </main>
+</body>
+</html>

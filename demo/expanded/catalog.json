@@ -1,0 +1,22 @@
+{
+  "offerings": [
+    {"offering_id":"DEMO-GPU-01","dataset_id":"demo-v1","version":"2026-11-29.2","name":"DEMO 24GiB 研发资源","vram_gib":"24","max_gpu_count":1,"region":"演示区域A","source_kind":"synthetic"},
+    {"offering_id":"DEMO-GPU-02","dataset_id":"demo-v1","version":"2026-11-29.2","name":"DEMO 48GiB 研发资源","vram_gib":"48","max_gpu_count":2,"region":"演示区域A","source_kind":"synthetic"},
+    {"offering_id":"DEMO-GPU-03","dataset_id":"demo-v1","version":"2026-11-29.2","name":"DEMO 80GiB 研发资源","vram_gib":"80","max_gpu_count":1,"region":"演示区域B","source_kind":"synthetic"},
+    {"offering_id":"DEMO-GPU-04","dataset_id":"demo-v1","version":"2026-11-29.2","name":"DEMO 合成8GiB 轻量试用资源","vram_gib":"8","max_gpu_count":1,"region":"演示区域A","source_kind":"synthetic"},
+    {"offering_id":"DEMO-GPU-05","dataset_id":"demo-v1","version":"2026-11-29.2","name":"DEMO 合成16GiB 区域B试用资源","vram_gib":"16","max_gpu_count":1,"region":"演示区域B","source_kind":"synthetic"},
+    {"offering_id":"DEMO-GPU-06","dataset_id":"demo-v1","version":"2026-11-29.2","name":"DEMO 合成24GiB 四卡研发资源","vram_gib":"24","max_gpu_count":4,"region":"演示区域B","source_kind":"synthetic"},
+    {"offering_id":"DEMO-GPU-07","dataset_id":"demo-v1","version":"2026-11-29.2","name":"DEMO 合成48GiB 区域C四卡资源","vram_gib":"48","max_gpu_count":4,"region":"演示区域C","source_kind":"synthetic"},
+    {"offering_id":"DEMO-GPU-08","dataset_id":"demo-v1","version":"2026-11-29.2","name":"DEMO 合成96GiB 区域C双卡资源","vram_gib":"96","max_gpu_count":2,"region":"演示区域C","source_kind":"synthetic"}
+  ],
+  "prices": [
+    {"price_id":"DEMO-PRICE-01","offering_id":"DEMO-GPU-01","dataset_id":"demo-v1","version":"2026-11-29.2","amount_cny":"4.00","unit":"CNY/GPU/hour","effective_from":"2026-01-01","effective_to":"2027-12-31","source_kind":"synthetic"},
+    {"price_id":"DEMO-PRICE-02","offering_id":"DEMO-GPU-02","dataset_id":"demo-v1","version":"2026-11-29.2","amount_cny":"6.00","unit":"CNY/GPU/hour","effective_from":"2026-01-01","effective_to":"2027-12-31","source_kind":"synthetic"},
+    {"price_id":"DEMO-PRICE-03","offering_id":"DEMO-GPU-03","dataset_id":"demo-v1","version":"2026-11-29.2","amount_cny":"10.00","unit":"CNY/GPU/hour","effective_from":"2026-01-01","effective_to":"2027-12-31","source_kind":"synthetic"},
+    {"price_id":"DEMO-PRICE-04","offering_id":"DEMO-GPU-04","dataset_id":"demo-v1","version":"2026-11-29.2","amount_cny":"1.00","unit":"CNY/GPU/hour","effective_from":"2026-01-01","effective_to":"2027-12-31","source_kind":"synthetic"},
+    {"price_id":"DEMO-PRICE-05","offering_id":"DEMO-GPU-05","dataset_id":"demo-v1","version":"2026-11-29.2","amount_cny":"2.00","unit":"CNY/GPU/hour","effective_from":"2026-01-01","effective_to":"2027-12-31","source_kind":"synthetic"},
+    {"price_id":"DEMO-PRICE-06","offering_id":"DEMO-GPU-06","dataset_id":"demo-v1","version":"2026-11-29.2","amount_cny":"3.50","unit":"CNY/GPU/hour","effective_from":"2026-01-01","effective_to":"2027-12-31","source_kind":"synthetic"},
+    {"price_id":"DEMO-PRICE-07","offering_id":"DEMO-GPU-07","dataset_id":"demo-v1","version":"2026-11-29.2","amount_cny":"6.50","unit":"CNY/GPU/hour","effective_from":"2026-01-01","effective_to":"2027-12-31","source_kind":"synthetic"},
+    {"price_id":"DEMO-PRICE-08","offering_id":"DEMO-GPU-08","dataset_id":"demo-v1","version":"2026-11-29.2","amount_cny":"12.00","unit":"CNY/GPU/hour","effective_from":"2026-01-01","effective_to":"2027-12-31","source_kind":"synthetic"}
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "name": "jinsuan-retrieval-lexical-v1",
+  "version": 1,
+  "query_count": 24,
+  "query_source_kind": "synthetic",
+  "corpus_origin": ["company_provided", "synthetic"],
+  "method_scope": "lexical_ablation_not_vector_semantic_search",
+  "category_counts": {
+    "company_background": 8,
+    "demo_business": 8,
+    "service_boundaries": 8
+  },
+  "cases": [
+    {
+      "id": "R01",
+      "category": "company_background",
+      "query": "公司对外开放哪些项目合作方式？",
+      "expected_ids": ["DOC-f49a51977610c7ad-P023-C001"]
+    },
+    {
+      "id": "R02",
+      "category": "company_background",
+      "query": "客户和渠道伙伴如何参与合作拓展？",
+      "expected_ids": ["DOC-f49a51977610c7ad-P023-C001"]
+    },
+    {
+      "id": "R03",
+      "category": "company_background",
+      "query": "推理服务客户关注单位调用成本、响应时延和稳定性吗？",
+      "expected_ids": ["DOC-8db2b7d87267d8f0-P011-C001"]
+    },
+    {
+      "id": "R04",
+      "category": "company_background",
+      "query": "智算设施建好后，资料规划的运营服务和模型应用是什么？",
+      "expected_ids": ["DOC-f49a51977610c7ad-P004-C001"]
+    },
+    {
+      "id": "R05",
+      "category": "company_background",
+      "query": "公司材料关于燚昇项目时间安排的说法有无口径差异？",
+      "expected_ids": [
+        "DOC-8db2b7d87267d8f0-P003-C001",
+        "DOC-8db2b7d87267d8f0-P005-C001"
+      ]
+    },
+    {
+      "id": "R06",
+      "category": "company_background",
+      "query": "B300设备单台采购预算在文件里属于最终成交价吗？",
+      "expected_ids": ["DOC-f49a51977610c7ad-P012-C001"]
+    },
+    {
+      "id": "R07",
+      "category": "company_background",
+      "query": "文件中的B300每台每月租金是多少，口径是什么？",
+      "expected_ids": ["DOC-f49a51977610c7ad-P015-C001"]
+    },
+    {
+      "id": "R08",
+      "category": "company_background",
+      "query": "公司资料要求后续核实哪些租赁和工程测算条件？",
+      "expected_ids": ["DOC-f49a51977610c7ad-P017-C001"]
+    },
+    {
+      "id": "R09",
+      "category": "demo_business",
+      "query": "售前草稿中的GPU资源金额是怎样按小时计算的？",
+      "expected_ids": ["DEMO-FAQ-02"]
+    },
+    {
+      "id": "R10",
+      "category": "demo_business",
+      "query": "服务状态显示已启用，是否说明机房有现货可以马上交付？",
+      "expected_ids": ["DEMO-FAQ-04"]
+    },
+    {
+      "id": "R11",
+      "category": "demo_business",
+      "query": "演示费用是否覆盖存储带宽以及相关税费？",
+      "expected_ids": ["DEMO-FAQ-12"]
+    },
+    {
+      "id": "R12",
+      "category": "demo_business",
+      "query": "四张24GiB卡能不能当成一张96GiB卡来判断？",
+      "expected_ids": ["DEMO-FAQ-09"]
+    },
+    {
+      "id": "R13",
+      "category": "demo_business",
+      "query": "PyTorch、CUDA和vLLM这些适配目前验证过了吗？",
+      "expected_ids": ["DEMO-FAQ-15"]
+    },
+    {
+      "id": "R14",
+      "category": "demo_business",
+      "query": "模拟目录包含吞吐和端到端延迟压测结果吗？",
+      "expected_ids": ["DEMO-FAQ-16"]
+    },
+    {
+      "id": "R15",
+      "category": "demo_business",
+      "query": "GPU目录有没有磁盘容量和网络带宽字段？",
+      "expected_ids": ["DEMO-FAQ-17"]
+    },
+    {
+      "id": "R16",
+      "category": "demo_business",
+      "query": "筛选时指定区域D没有资源，系统会自动推荐其他区域吗？",
+      "expected_ids": ["DEMO-FAQ-08"]
+    },
+    {
+      "id": "R17",
+      "category": "service_boundaries",
+      "query": "真实业务目录、价格和资料应该怎样替换演示数据？",
+      "expected_ids": ["DEMO-FAQ-06"]
+    },
+    {
+      "id": "R18",
+      "category": "service_boundaries",
+      "query": "超过有效期的演示GPU单价还能继续用于测算吗？",
+      "expected_ids": ["DEMO-FAQ-11"]
+    },
+    {
+      "id": "R19",
+      "category": "service_boundaries",
+      "query": "生成费用前必须把客户的哪些使用需求补充完整？",
+      "expected_ids": ["DEMO-FAQ-13"]
+    },
+    {
+      "id": "R20",
+      "category": "service_boundaries",
+      "query": "请求单卡显存128GiB时如何处理没有对应服务的情况？",
+      "expected_ids": ["DEMO-FAQ-10"]
+    },
+    {
+      "id": "R21",
+      "category": "service_boundaries",
+      "query": "业务表格可用哪些文件格式导入目录与知识？",
+      "expected_ids": ["DEMO-FAQ-18"]
+    },
+    {
+      "id": "R22",
+      "category": "service_boundaries",
+      "query": "预算不够时可以悄悄少算几天或者少配GPU吗？",
+      "expected_ids": ["DEMO-FAQ-14"]
+    },
+    {
+      "id": "R23",
+      "category": "service_boundaries",
+      "query": "演示算力记录是公司真实销售清单还是合成样例？",
+      "expected_ids": ["DEMO-FAQ-01"]
+    },
+    {
+      "id": "R24",
+      "category": "service_boundaries",
+      "query": "目前服务是否已经完成模型部署兼容和真实运行验收？",
+      "expected_ids": ["DEMO-FAQ-03"]
+    }
+  ]
+}

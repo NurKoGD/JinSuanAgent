@@ -1,0 +1,8 @@
+[
+  {"note_id":"DEMO-COMPAT-01","dataset_id":"demo-v1","version":"2026-11-29.2","offering_id":"DEMO-GPU-01","software":"CUDA","status":"unknown","deployment_verified":false,"text":"合成备注：CUDA仅为需求标签，驱动及运行时兼容未验证；没有真实部署证明。","source_kind":"synthetic"},
+  {"note_id":"DEMO-COMPAT-02","dataset_id":"demo-v1","version":"2026-11-29.2","offering_id":"DEMO-GPU-02","software":"PyTorch","status":"unknown","deployment_verified":false,"text":"合成备注：PyTorch版本、算子及依赖兼容未验证；双卡字段不证明软件可运行，没有真实部署证明。","source_kind":"synthetic"},
+  {"note_id":"DEMO-COMPAT-03","dataset_id":"demo-v1","version":"2026-11-29.2","offering_id":"DEMO-GPU-03","software":"vLLM","status":"unknown","deployment_verified":false,"text":"合成备注：vLLM、模型格式及量化方案兼容未验证；80GiB字段不证明模型可加载，没有真实部署证明。","source_kind":"synthetic"},
+  {"note_id":"DEMO-COMPAT-04","dataset_id":"demo-v1","version":"2026-11-29.2","offering_id":"DEMO-GPU-06","software":"NCCL","status":"unknown","deployment_verified":false,"text":"合成备注：NCCL通信、互联拓扑和四卡并行兼容未验证；张数仅用于字段筛选，没有真实部署证明。","source_kind":"synthetic"},
+  {"note_id":"DEMO-COMPAT-05","dataset_id":"demo-v1","version":"2026-11-29.2","offering_id":"DEMO-GPU-07","software":"PyTorch distributed","status":"unknown","deployment_verified":false,"text":"合成备注：PyTorch分布式、张量并行和容器依赖兼容未验证；地域标签不提供工程证据，没有真实部署证明。","source_kind":"synthetic"},
+  {"note_id":"DEMO-COMPAT-06","dataset_id":"demo-v1","version":"2026-11-29.2","offering_id":"DEMO-GPU-08","software":"vLLM tensor parallel","status":"unknown","deployment_verified":false,"text":"合成备注：vLLM双卡并行及长上下文负载兼容未验证；96GiB不是性能或部署承诺，没有真实部署证明。","source_kind":"synthetic"}
+]

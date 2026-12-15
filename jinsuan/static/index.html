@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>锦算助手 · 售前咨询</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <script src="/static/app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><strong>锦算助手</strong><span>售前咨询</span></div>
+    <div class="top-status"><a href="/data">数据与资料</a><span class="badge" id="source-label">模拟业务数据</span><span id="model-status">连接中</span></div>
+  </header>
+  <main class="workspace">
+    <aside class="consultations">
+      <div class="section-heading"><h2>咨询记录</h2><button id="new-thread" type="button">新建咨询</button></div>
+      <label class="dataset-choice" for="dataset-select">新咨询数据集<select id="dataset-select"><option value="demo-v1">demo-v1 / 模拟</option></select></label>
+      <nav id="thread-list" aria-label="咨询记录"></nav>
+      <div class="dataset-note"><strong id="dataset-version">DEMO / v1</strong><span id="dataset-origin">目录、价格与FAQ均为模拟资料，非公司正式报价。</span></div>
+    </aside>
+    <section class="conversation">
+      <div class="conversation-heading"><div><h1 id="thread-title">新咨询</h1><span id="thread-status">待输入</span></div><span id="run-info"></span></div>
+      <div id="dialogue" class="dialogue" aria-live="polite">
+        <div class="empty"><h2>客户需求</h2><p>用途、GPU张数、单卡显存、使用时间与资源预算</p></div>
+      </div>
+      <div id="questions" class="questions" hidden></div>
+      <div id="error" class="error" role="alert" hidden></div>
+      <form id="message-form">
+        <label for="message">客户描述 / 补充信息</label>
+        <textarea id="message" rows="3" maxlength="5000" required placeholder="推理验证，1张GPU，单卡显存至少32GiB，每天8小时，共20天，资源预算1500元。"></textarea>
+        <div class="composer-footer"><span id="activity" role="status">仅估算GPU资源费用</span><button id="send" type="submit">发送</button></div>
+      </form>
+    </section>
+    <aside class="details">
+      <section><div class="section-heading"><h2>需求清单</h2><span id="revision"></span></div><dl id="requirements"><div><dt>状态</dt><dd>待整理</dd></div></dl></section>
+      <section><h2>候选与费用</h2><div id="costs" class="muted">尚未筛选</div></section>
+      <section><h2>资料依据</h2><div id="evidence" class="muted">尚未检索</div></section>
+      <section><h2>处理记录</h2><ol id="trace" class="trace"></ol></section>
+      <section><h2>历史方案</h2><div id="proposal-history" class="muted">尚未生成</div></section>
+    </aside>
+  </main>
+</body>
+</html>

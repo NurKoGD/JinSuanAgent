@@ -1,0 +1,6 @@
+{
+  "8db2b7d87267d8f051af79eae526e562a3524850e6f812c7b4c05cff67a0ce40": {
+    "review_note": "人工核对：第3页与第5页工期表达不同，需要确认项目范围、阶段及资料版本。页码为物理页。",
+    "conflict_pages": {"3": "company-yisheng-schedule", "5": "company-yisheng-schedule"}
+  }
+}

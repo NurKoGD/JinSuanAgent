@@ -1,0 +1,9 @@
+offering_id,dataset_id,version,name,vram_gib,max_gpu_count,region,source_kind
+DEMO-GPU-01,demo-v1,2026-11-29.2,DEMO 24GiB 研发资源,24,1,演示区域A,synthetic
+DEMO-GPU-02,demo-v1,2026-11-29.2,DEMO 48GiB 研发资源,48,2,演示区域A,synthetic
+DEMO-GPU-03,demo-v1,2026-11-29.2,DEMO 80GiB 研发资源,80,1,演示区域B,synthetic
+DEMO-GPU-04,demo-v1,2026-11-29.2,DEMO 合成8GiB 轻量试用资源,8,1,演示区域A,synthetic
+DEMO-GPU-05,demo-v1,2026-11-29.2,DEMO 合成16GiB 区域B试用资源,16,1,演示区域B,synthetic
+DEMO-GPU-06,demo-v1,2026-11-29.2,DEMO 合成24GiB 四卡研发资源,24,4,演示区域B,synthetic
+DEMO-GPU-07,demo-v1,2026-11-29.2,DEMO 合成48GiB 区域C四卡资源,48,4,演示区域C,synthetic
+DEMO-GPU-08,demo-v1,2026-11-29.2,DEMO 合成96GiB 区域C双卡资源,96,2,演示区域C,synthetic

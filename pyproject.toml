@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jinsuan-agent"
+version = "0.1.0"
+description = "Local compute presales agent prototype with synthetic business data"
+requires-python = ">=3.12"
+dependencies = [
+  "langgraph>=1.0,<2",
+  "langchain-core>=1.0,<2",
+  "langchain-deepseek>=1.0,<2",
+  "langgraph-checkpoint-sqlite>=3,<4",
+  "pydantic>=2.10,<3",
+  "fastapi>=0.115,<1",
+  "uvicorn>=0.34,<1",
+  "python-dotenv>=1,<2",
+  "pypdf>=5,<7",
+  "openpyxl>=3.1,<4",
+  "python-multipart>=0.0.20,<1",
+  "python-docx>=1.2,<2",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<10", "pytest-asyncio>=1,<2", "httpx>=0.28,<1", "playwright>=1.50,<2"]
+
+[tool.setuptools.packages.find]
+include = ["jinsuan*"]
+
+[tool.setuptools.package-data]
+jinsuan = ["static/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"

@@ -1,0 +1,8 @@
+{
+  "offerings": [
+    {"offering_id":"DEMO-GPU-01","dataset_id":"demo-v1","version":"2026-11-29.2","name":"DEMO 合成错误单位测试资源","vram_gib":"24","max_gpu_count":1,"region":"演示区域A","source_kind":"synthetic"}
+  ],
+  "prices": [
+    {"price_id":"DEMO-INVALID-UNIT","offering_id":"DEMO-GPU-01","dataset_id":"demo-v1","version":"2026-11-29.2","amount_cny":"4.00","unit":"CNY/month","effective_from":"2026-01-01","effective_to":"2027-12-31","source_kind":"synthetic"}
+  ]
+}
